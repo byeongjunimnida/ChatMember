@@ -1,0 +1,32 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.aps
+*.VC.db
+*.VC.opendb
+ipch/
+
+# 빌드 결과
+bin/
+obj/
+x64/
+x86/
+Debug/
+Release/
+*.pdb
+*.ilk
+*.obj
+*.exe
+*.dll
+
+# 실행 중 생성되는 데이터 / 로그
+members.dat
+members.csv
+members.txt
+data/
+logs/
+*.log
+client.ini
+client_settings.xml
+server_log_*.txt
